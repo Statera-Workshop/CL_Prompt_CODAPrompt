@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| CODA-Prompt | no function code (learning algorithm); trained model: `perception.observed_attribute` | supervised (continual) on a frozen public ViT-B/16 | adapted, S budget | pass | 0.532 | 1 / 1 |
+| CODA-Prompt | no function code (learning algorithm); trained model: `perception.observed_attribute` | supervised (continual) on a frozen public ViT-B/16 | adapted, S budget | pass | 0.532 | 5 / 5 |
 
 ## Method
 
@@ -27,6 +27,12 @@ Value: final average accuracy over the 6 tasks, all 36 classes compete (class-in
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `cl_codaprompt_v2` | 0.532 | 0.182 | 0.192 | 0.846 -> 0.170 | pass |
+| 778 | `cl_codaprompt_v2_s778` | 0.543 | 0.161 | 0.171 | 0.865 -> 0.176 | pass |
+| 779 | `cl_codaprompt_v2_s779` | 0.545 | 0.161 | 0.171 | 0.892 -> 0.161 | pass |
+| 780 | `cl_codaprompt_v2_s780` | 0.583 | 0.156 | 0.166 | 0.949 -> 0.179 | pass |
+| 781 | `cl_codaprompt_v2_s781` | 0.566 | 0.165 | 0.175 | 0.962 -> 0.196 | pass |
+
+All 5 finished seeds: mean 0.554, range 0.532 - 0.583 (failed runs included).
 
 ![training loss](curve.png)
 
