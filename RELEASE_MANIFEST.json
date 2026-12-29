@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "cl_codaprompt_v2_model.pth",
+      "run": "cl_codaprompt_v2",
+      "sha256": "3f68c3e4ee2bcd5170fe9232b0a667c09dc5768535b7bcc299b2510d09fe3b13",
+      "mb": 7.9
+    }
+  ]
+}
